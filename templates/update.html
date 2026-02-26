@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block body %}
+    
+
+
+<div class="container">
+    <h3> Update your Todo</h3>
+    <form action="/update/{{todo.sno}}" method ="POST">
+  <div class="mb-3 my-3" >
+    <label for="todoTitle" class="form-label">Todo Title</Title></label>
+    <input type="text" class="form-control" name = "title" id="todoTitle" value="{{todo.title}}" aria-describedby="emailHelp">
+   
+  </div>
+  <div class="mb-3">
+    <label for="todoDescription" class="form-label">Todo Description</label>
+    <input type="text" name = "desc" class="form-control" value="{{todo.desc}}" id="todoDescription">
+  </div>
+
+  <button type="submit" class="btn btn-dark">Update</button>
+</form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+{% endblock body %}
